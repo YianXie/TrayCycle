@@ -1,6 +1,6 @@
 # TrayCycle
 
-> By team TriCycle (Ian Xie, Gordon Ji, Aryan Mahajan), for 2026-2027 SAS CSHS Hackathon.
+> By team TriCycle (Ian Xie, Gordon Ji, Aryan Mahajan) | **Won 1st place in the 2026-2027 annual SAS CSHS (Computer Science Honor Society) hackathon.**
 
 A camera-based food-waste tracker for the SAS cafeteria, presented measured waste in kg per dish plus a dashboard the kitchen can act on.
 
